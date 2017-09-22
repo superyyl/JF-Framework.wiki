@@ -103,3 +103,14 @@ drawSegment(from: cc.Vec2, to: cc.Vec2, lineWidth?: number, color?: cc.Color): v
 |---|---|
 |from|起点|
 |to|终点|
+
+### 多边形
+
+drawPoly(verts: cc.Vec2[], fillColor: cc.Color, borderWidth: number, borderColor: cc.Color): void
+
+|||
+|---|---|
+|verts|顶点数组|
+|fillColor|填充颜色|
+|borderWidth|边界宽|
+|borderColor|边界颜色|
