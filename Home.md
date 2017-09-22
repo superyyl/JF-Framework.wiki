@@ -1,4 +1,4 @@
-# 组件
+# 组件(Component)
 
 |组件名|说明|
 |---|---|
@@ -14,5 +14,12 @@
 |[TimerLabel](Component/TimerLabel.md)|倒计时标签|
 |[TypingLabel](Component/TypingLabel.md)|打字机标签|
 
-# 装饰器
+# 装饰器(Decorator)
 
+# MVC框架(MVC Framework)
+
+# 事件机制(EventProtocol)
+
+# 状态机(StateMachine)
+
+# 管理器(Manager)
